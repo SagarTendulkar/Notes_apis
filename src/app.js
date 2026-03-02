@@ -24,7 +24,7 @@ app.get('/', (req, res) => {
 // import routes
 const noteRoutes = require("./routes/notesRoutes")
 
-app.use("/notes", noteRoutes)
+app.use("/api/notes", noteRoutes)
 
 // Exporting 
 module.exports = app;
